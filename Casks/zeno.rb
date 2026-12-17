@@ -1,6 +1,6 @@
 cask "zeno" do
-  version "1.6.3"
-  sha256 "024039544d52270b575459c384c5657c5636455bcfb9e041c402f9bd655618eb"
+  version "1.6.4"
+  sha256 "404d8fdfe48e0fd62f20ef9d8c37d93fbd6210effa8a8e025f7994bba5dee6a1"
 
   url "https://github.com/chmenegatti/zeno/releases/download/v#{version}/Zeno-#{version}-macos-universal.dmg"
   name "Zeno"
